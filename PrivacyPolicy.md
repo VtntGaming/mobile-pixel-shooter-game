@@ -2,7 +2,7 @@
 
 **Publisher:** VtntGames
 **Game:** *Pixel Shooter Game* (mobile / Android)
-**Effective date:** 2025-10-24
+**Effective date:** 2025-10-27
 
 ---
 
@@ -15,18 +15,17 @@ This document describes the content, privacy, data, safety and moderation polici
 ## 2. Contact & publisher info
 
 * **Publisher name:** VtntGames
-* **Developer contact email:** `support@vtntgames.example` *(replace with real address)*
-* **Support URL / Privacy Policy URL:** `https://vtntgames.example/privacy` *(replace with a reachable URL)*
+* **Developer contact email:** ``
+* **Privacy Policy URL:** [Privacy policy](https://github.com/VtntGaming/mobile-pixel-shooter-game/blob/main/PrivacyPolicy.md)
 
-> Note: Google Play requires an active privacy policy URL on the store listing and inside the app. ([Trợ Giúp Google][1])
-
+> Note: Google Play requires an active privacy policy URL on the store listing and inside the app.
 ---
 
 ## 3. Content & Rating
 
 * **Game type:** Cartoon / pixel-style shooter (fictional combat).
 * **Violence level:** Non-graphic, fictional cartoon violence (enemy sprites, health reduction, explosions).
-* **Prohibited content:** No graphic gore, no sexual content, no hate speech, no promotion of real-world violent wrongdoing. Apps with gratuitous or graphic violence may be removed. Keep depictions non-graphic and contextualized as game mechanics. ([Trợ Giúp Google][2])
+* **Prohibited content:** No graphic gore, no sexual content, no hate speech, no promotion of real-world violent wrongdoing. Apps with gratuitous or graphic violence may be removed. Keep depictions non-graphic and contextualized as game mechanics.
 
 ---
 
@@ -53,7 +52,7 @@ We are committed to user privacy and comply with Google Play data disclosure req
 
 * We share analytics and ad-related data with service providers (e.g., analytics SDKs, ad networks). List third-party SDKs in your privacy policy and in Play Console data disclosures.
 
-**Google Play Data safety:** complete the Data safety form in Play Console and ensure the privacy policy and in-app disclosures align with answers. ([Trợ Giúp Google][3])
+**Google Play Data safety:** complete the Data safety form in Play Console and ensure the privacy policy and in-app disclosures align with answers.
 
 ---
 
@@ -80,7 +79,7 @@ Always declare any sensitive permission use inside the app and in the Play Conso
 
 ## 7. Children & Age-gating
 
-* If your game is directed at children or likely to attract minors, follow Google Play Families policies and COPPA-related considerations. For kids-directed content you must have an appropriate privacy policy and only collect data allowed for children. If not targeted to children, still provide age gates for features that are restricted (e.g., chat, purchases). ([Trợ Giúp Google][1])
+* If your game is directed at children or likely to attract minors, follow Google Play Families policies and COPPA-related considerations. For kids-directed content you must have an appropriate privacy policy and only collect data allowed for children. If not targeted to children, still provide age gates for features that are restricted (e.g., chat, purchases).
 
 ---
 
@@ -151,9 +150,9 @@ Always declare any sensitive permission use inside the app and in the Play Conso
 
 ## References (most relevant)
 
-* Google Play — Prepare your app for review / privacy policy requirement. ([Trợ Giúp Google][1])
-* Google Play — Data safety documentation & how to fill the form. ([Trợ Giúp Google][3])
-* Google Play — Violence / Inappropriate content guidance. ([Trợ Giúp Google][2])
-* Guidance on SDK data disclosure for Play services. ([Google for Developers][4])
+* [Google Play — Prepare your app for review / privacy policy requirement.](https://support.google.com/googleplay/android-developer/answer/9859455)
+* [Google Play — Data safety documentation & how to fill the form.](https://support.google.com/googleplay/android-developer/answer/10787469)
+* [Google Play — Violence / Inappropriate content guidance.](https://support.google.com/googleplay/android-developer/answer/9878810)
+* [Guidance on SDK data disclosure for Play services.](https://developers.google.com/android/guides/play-data-disclosure)
 
 ---
