@@ -65,7 +65,7 @@ Only request permissions necessary for features. Common examples for a mobile sh
 * `GET_ACCOUNTS` / `READ_CONTACTS` — **do not request** unless feature requires it; avoid for this genre.
 * Location / Camera / Microphone — **do not request** unless the game actually uses them; if requested, declare purpose and justify in privacy policy.
 
-Always declare any sensitive permission use inside the app and in the Play Console. If you request sensitive permissions, Google Play expects a clear explanation and privacy disclosure. ([Trợ Giúp Google][1])
+Always declare any sensitive permission use inside the app and in the Play Console. If you request sensitive permissions, Google Play expects a clear explanation and privacy disclosure.
 
 ---
 
@@ -116,15 +116,15 @@ Always declare any sensitive permission use inside the app and in the Play Conso
 
 ## 12. Transparency & change log
 
-* Post privacy policy URL on store listing and inside app. Update the policy when practices change and update the effective date. ([Trợ Giúp Google][1])
+* Post privacy policy URL on store listing and inside app. Update the policy when practices change and update the effective date.
 
 ---
 
 ## 13. Google Play submission checklist (quick)
 
-* [X] Valid privacy policy URL on store listing and inside app. ([Trợ Giúp Google][1])
-* [X] Complete **Data safety** form in Play Console, accurately listing all collected/shared data and security practices. ([Trợ Giúp Google][3])
-* [X] Ensure content (icon, screenshots, description) does not show graphic violence. ([Trợ Giúp Google][2])
+* [X] Valid privacy policy URL on store listing and inside app.
+* [X] Complete **Data safety** form in Play Console, accurately listing all collected/shared data and security practices.
+* [X] Ensure content (icon, screenshots, description) does not show graphic violence.
 * [X] Use Google Play Billing for purchases and declare IAP in the store listing.
 * [X] Provide contact email and support URL.
 * [X] Target required SDK version and follow Play Console technical requirements (update as Google requires).
@@ -134,7 +134,7 @@ Always declare any sensitive permission use inside the app and in the Play Conso
 
 ## 14. Example short privacy snippet (for store listing)
 
-> *Pixel Shooter Game* by VtntGames respects your privacy. We collect minimal device and gameplay data for analytics, crash reporting, and to enable online features. We do not collect sensitive personal data. For details and choices (including ad personalization and data deletion), see our privacy policy: `https://vtntgames.example/privacy`.
+> *Pixel Shooter Game* by VtntGames respects your privacy. We collect minimal device and gameplay data for analytics, crash reporting, and to enable online features. We do not collect sensitive personal data. For details and choices (including ad personalization and data deletion), see our privacy policy: `https://github.com/VtntGaming/mobile-pixel-shooter-game/blob/main/PrivacyPolicy.md`.
 
 *(Replace URL and the text as required — the privacy policy must match the Data safety answers.)*
 
